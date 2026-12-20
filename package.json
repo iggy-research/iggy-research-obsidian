@@ -1,6 +1,6 @@
 {
 	"name": "read-my-draft",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"description": "Editor's comments on your draft in Obsidian, without rewriting it",
 	"type": "module",
@@ -22,5 +22,9 @@
 		"obsidian": "^1.16.0",
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.76.0"
+	},
+	"dependencies": {
+		"@codemirror/state": "6.7.6",
+		"@codemirror/view": "6.43.13"
 	}
 }

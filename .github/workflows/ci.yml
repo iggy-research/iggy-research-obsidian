@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write # szkic wydania przy tagu
+      id-token: write # poświadczenie pochodzenia plików
+      attestations: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,6 +21,14 @@ jobs:
       - run: npm test
       - run: npm run lint
       - run: npm run build
+      - name: Attest release files
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/attest-build-provenance@v4
+        with:
+          subject-path: |
+            main.js
+            manifest.json
+            styles.css
       - name: Draft release
         if: startsWith(github.ref, 'refs/tags/')
         env:
