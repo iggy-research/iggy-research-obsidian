@@ -1,0 +1,26 @@
+{
+	"name": "read-my-draft",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Editor's comments on your draft in Obsidian, without rewriting it",
+	"type": "module",
+	"license": "AGPL-3.0-only",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc && node esbuild.config.mjs production",
+		"lint": "eslint .",
+		"test": "node --test test/*.test.ts"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.5",
+		"@types/node": "^22.20.8",
+		"esbuild": "^0.25.5",
+		"eslint": "^9.39.5",
+		"eslint-plugin-obsidianmd": "^0.4.2",
+		"globals": "^17.15.0",
+		"jiti": "^2.7.0",
+		"obsidian": "^1.16.0",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.76.0"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"id": "read-my-draft",
+	"name": "Read My Draft",
+	"version": "0.1.0",
+	"minAppVersion": "1.11.4",
+	"description": "Get 3 to 5 editor's comments on a draft, right under your paragraphs. AI asks questions and points out weak spots, but never rewrites your text.",
+	"author": "Iggy Research",
+	"authorUrl": "https://iggy-research.com",
+	"isDesktopOnly": false
+}

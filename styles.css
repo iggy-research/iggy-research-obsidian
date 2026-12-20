@@ -1,0 +1,8 @@
+.rmd-quote { background: color-mix(in srgb, var(--interactive-accent) 16%, transparent); border-bottom: 2px solid color-mix(in srgb, var(--interactive-accent) 60%, transparent); }
+/* odstęp jako padding: marginesów bloków CodeMirror nie wlicza do wysokości */
+.rmd-comment { padding: 6px 0 8px; }
+.rmd-comment > div { display: flex; gap: 10px; align-items: baseline; padding: 8px 12px; border-left: 3px solid var(--interactive-accent);
+  border-radius: 0 var(--radius-s) var(--radius-s) 0; background: var(--background-secondary); font-family: var(--font-interface); font-size: var(--font-ui-medium); line-height: 1.5; white-space: normal; }
+.rmd-comment strong { flex: none; color: var(--text-accent); }
+.rmd-comment span { flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: text; }
+.rmd-comment button { flex: none; width: 24px; height: 24px; padding: 0; font-size: 16px; line-height: 1; }
