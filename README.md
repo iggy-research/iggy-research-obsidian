@@ -34,7 +34,7 @@ In **Settings → Read My Draft**:
 
 ## Install
 
-Until the plugin is in the community directory: download `main.js`, `manifest.json` and `styles.css` from the latest release, put them in `<your vault>/.obsidian/plugins/read-my-draft/`, and turn the plugin on in **Settings → Community plugins**. It needs Obsidian 1.11.4 or newer.
+In Obsidian, open **Settings → Community plugins → Browse**, search for **Read My Draft**, then install and enable it. Or start from the [plugin page](https://community.obsidian.md/plugins/read-my-draft). It needs Obsidian 1.11.4 or newer.
 
 ## Development
 
